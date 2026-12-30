@@ -1,6 +1,6 @@
-# [Invoicelet](https://invoicelet.com) — Free Online Invoice Generator
+# [Invoicelet](https://invoicelet.infoicy.com) — Free Online Invoice Generator
 
-**[invoicelet.com](https://invoicelet.com)** is a free, open-source invoice generator that runs entirely in your browser. Create professional invoices and export them as PDFs — no sign-up, no server, no fees.
+**[invoicelet.infoicy.com](https://invoicelet.infoicy.com)** is a free, open-source invoice generator that runs entirely in your browser. Create professional invoices and export them as PDFs — no sign-up, no server, no fees.
 
 ## Features
 
@@ -15,7 +15,7 @@
 
 ## How It Works
 
-1. Open **[invoicelet.com](https://invoicelet.com)**
+1. Open **[invoicelet.infoicy.com](https://invoicelet.infoicy.com)**
 2. Fill in your company and client details
 3. Add line items with quantities and prices
 4. Choose your currency and language
@@ -37,5 +37,5 @@ All rights reserved. This source code is publicly visible for transparency but i
 
 ## Links
 
-- **Website:** [invoicelet.com](https://invoicelet.com)
+- **Website:** [invoicelet.infoicy.com](https://invoicelet.infoicy.com)
 - **Source:** [github.com/bumbeishvili/invoicelet.com](https://github.com/bumbeishvili/invoicelet.com)

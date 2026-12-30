@@ -4,7 +4,7 @@
 
 ## About
 
-Invoicelet is a browser-based invoice generator at https://invoicelet.com. It runs entirely client-side — no data is sent to any server. Invoices and saved versions are stored locally in the browser using localStorage.
+Invoicelet is a browser-based invoice generator at https://invoicelet.infoicy.com. It runs entirely client-side — no data is sent to any server. Invoices and saved versions are stored locally in the browser using localStorage.
 
 ## Features
 
@@ -22,7 +22,7 @@ Invoicelet is a browser-based invoice generator at https://invoicelet.com. It ru
 
 ## How It Works
 
-1. Open https://invoicelet.com
+1. Open https://invoicelet.infoicy.com
 2. Fill in company name, address, and client details, in place
 3. Add line items with descriptions, quantities, and prices
 4. Choose currency and language
@@ -38,5 +38,5 @@ Invoicelet is a browser-based invoice generator at https://invoicelet.com. It ru
 
 ## Links
 
-- Website: https://invoicelet.com
+- Website: https://invoicelet.infoicy.com
 - Repository: https://github.com/bumbeishvili/invoicelet.com
